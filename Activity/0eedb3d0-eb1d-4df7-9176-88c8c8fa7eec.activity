@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "0eedb3d0-eb1d-4df7-9176-88c8c8fa7eec",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "ade276e6-3c54-455f-9c34-8a7038497804",
+    "description": "sss",
+    "botIds": [],
+    "version": 1,
+    "actions": [],
+    "variableMappings": [],
+    "outputMappings": [],
+    "metaData": [],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "resourceId": "0eedb3d0-eb1d-4df7-9176-88c8c8fa7eec",
+    "name": "test11"
+  }
+}
