@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "f18122e9-47b5-4146-83c9-f205254e5f8d",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "cb80f4bd-a0c5-440f-95d3-c07c25a35148",
+    "description": "ss",
+    "botIds": [],
+    "version": 1,
+    "actions": [],
+    "variableMappings": [],
+    "outputMappings": [],
+    "metaData": [],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "resourceId": "f18122e9-47b5-4146-83c9-f205254e5f8d",
+    "name": "sss"
+  }
+}
