@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "accent": "#7bc1e8",
+    "route": "testing1412",
+    "description": "testing",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "resourceId": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "name": "testing"
+  }
+}
