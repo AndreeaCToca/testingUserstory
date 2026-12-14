@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "69e4b484-315d-43b6-a3c5-a25bbf648f6e",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "69e4b484-315d-43b6-a3c5-a25bbf648f6e",
+    "description": "ss",
+    "datastoreType": "Internal",
+    "workspaceId": "fde9ca6f-a602-4f9d-94c2-7742e20763f8",
+    "resourceId": "69e4b484-315d-43b6-a3c5-a25bbf648f6e",
+    "name": "ds"
+  }
+}
