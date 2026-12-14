@@ -1,0 +1,16 @@
+{
+  "key": "table",
+  "after": "updated",
+  "column": {
+    "name": "table",
+    "label": "table",
+    "type": "tableV3Array:table",
+    "isPrimaryKey": false,
+    "foreignKeyTable": "01a27441-02b5-7417-b78a-2f24f34abaaf",
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    },
+    "onDeleteOperation": "None"
+  }
+}
